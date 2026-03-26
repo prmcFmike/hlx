@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Marketplace — hlx 预览</title>
+  <style>
+    :root{--bg:#fff;--accent:#00c2a8;--brand:#5b2e8a}
+    body{font-family:Inter,system-ui,Segoe UI,Roboto,Arial;background:var(--bg);margin:0;color:#111}
+    header{display:flex;align-items:center;justify-content:space-between;padding:16px 28px;border-bottom:1px solid #f0eef6}
+    .logo{font-weight:700;color:var(--brand)}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;max-width:1100px;margin:20px auto;padding:0 20px}
+    .card{border:1px solid #f0eef6;border-radius:8px;padding:12px}
+    .price{color:var(--accent);font-weight:700}
+    a.back{color:var(--brand);text-decoration:none}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">侠聚 市集</div>
+    <nav><a class="back" href="/hlx/">← 返回总览</a></nav>
+  </header>
+  <main class="grid">
+    <div class="card"><h4>城市建造包 Pro</h4><div class="price">¥15</div><p>含 1200+ 贴图，商业可用。作者：CraftStudio</p><button style="padding:8px 12px;background:var(--brand);color:#fff;border-radius:6px;border:0">购买 / 试用</button></div>
+    <div class="card"><h4>高级纹理包</h4><div class="price">¥8</div><p>支持多版本，含安装脚本。</p><button style="padding:8px 12px;background:var(--brand);color:#fff;border-radius:6px;border:0">购买</button></div>
+    <div class="card"><h4>工具 - 快速安装器</h4><div class="price">免费</div><p>自动识别设备与版本。</p><button style="padding:8px 12px;background:var(--eee);color:#333;border-radius:6px;border:0">下载免费版</button></div>
+  </main>
+  <footer style="max-width:1100px;margin:20px auto;padding:0 20px;color:#889">示例页面 — Marketplace · 资源市集</footer>
+</body>
+</html>

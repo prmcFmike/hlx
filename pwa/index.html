@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>PWA Mobile Preview — hlx 预览</title>
+  <meta name="mobile-web-app-capable" content="yes">
+  <style>
+    :root{--bg:#0b1320;--card:#0f1724;--accent:#00e676}
+    body{font-family:Inter,system-ui,Segoe UI,Roboto,Arial;background:var(--bg);color:#dfffe6;margin:0}
+    header{display:flex;align-items:center;justify-content:space-between;padding:14px}
+    .logo{font-weight:700}
+    .app{max-width:420px;margin:18px auto;padding:12px}
+    .card{background:var(--card);padding:14px;border-radius:12px;margin-bottom:12px}
+    .bigbtn{display:block;background:var(--accent);color:#062b00;padding:12px;border-radius:10px;text-align:center;text-decoration:none}
+    a.back{color:#bfecc9;text-decoration:none}
+  </style>
+</head>
+<body>
+  <header><div class="logo">hlx PWA 预览</div><nav><a class="back" href="/hlx/">← 返回总览</a></nav></header>
+  <main class="app">
+    <div class="card"><h3>今日推荐</h3><p style="color:#9fdab2">城市建造包（兼容移动）</p><a class="bigbtn" href="#">一键安装</a></div>
+    <div class="card"><h4>下载队列</h4><p>正在下载：0 / 3</p></div>
+    <div class="card"><h4>离线包</h4><p>已缓存：精选资源包（离线可用）</p></div>
+  </main>
+  <footer style="max-width:420px;margin:12px auto;text-align:center;color:#889">示例页面 — Mobile-first · PWA</footer>
+</body>
+</html>

@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Community Hub — hlx 预览</title>
+  <style>
+    :root{--bg:#f6f7f5;--brand:#1f8a70;--muted:#7a8680}
+    body{font-family:Inter,system-ui,Segoe UI,Roboto,Arial;background:var(--bg);margin:0;color:#0b1a18}
+    header{background:#fff;padding:14px 20px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #e8ece9}
+    .logo{font-weight:700;color:var(--brand)}
+    .layout{display:grid;grid-template-columns:2fr 1fr;gap:18px;max-width:1100px;margin:20px auto;padding:0 20px}
+    .stream{background:#fff;padding:16px;border-radius:8px}
+    .item{padding:12px;border-bottom:1px dashed #eef2ee}
+    .item h4{margin:0 0 6px}
+    .side{background:#fff;padding:16px;border-radius:8px}
+    .badge{display:inline-block;padding:6px 8px;background:#fff;border-radius:6px;border:1px solid #e6efe9;margin-right:8px;color:var(--brand)}
+    a.back{color:var(--brand);text-decoration:none}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">侠聚 · 社区中心</div>
+    <nav><a class="back" href="/hlx/">← 返回总览</a></nav>
+  </header>
+  <div class="layout">
+    <main class="stream">
+      <h3>社区动态（最新）</h3>
+      <div class="item"><h4>求助：某模组安装失败（附日志）</h4><div style="color:#556">作者：小李 · 回复 42 · 热度 ★★★★</div></div>
+      <div class="item"><h4>分享：我的 Minecraft 城市建造合集</h4><div style="color:#556">作者：CraftStudio · 回复 18 · 资源 120MB</div></div>
+      <div class="item"><h4>活动：3 月份 Weekend 创作挑战</h4><div style="color:#556">官方 · 参与 240 人</div></div>
+    </main>
+    <aside class="side">
+      <h4>热门专题</h4>
+      <div class="badge">Minecraft</div><div class="badge">手游工具</div>
+      <h4 style="margin-top:12px">用户排行</h4>
+      <ol style="padding-left:18px;margin:8px 0"><li>CraftStudio</li><li>mod_master</li><li>小李</li></ol>
+    </aside>
+  </div>
+  <footer style="max-width:1100px;margin:12px auto;padding:0 20px;color:#889">示例页面 — Community Hub · 社区优先</footer>
+</body>
+</html>

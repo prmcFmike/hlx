@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Modern Minimal — hlx 预览</title>
+  <style>
+    :root{--bg:#ffffff;--primary:#0f6fc1;--muted:#6e7b8a;--accent:#ff7a59}
+    body{font-family:Inter,system-ui,Segoe UI,Roboto,Arial;background:var(--bg);color:#0b1220;margin:0}
+    header{display:flex;align-items:center;justify-content:space-between;padding:20px 40px;border-bottom:1px solid #eef2f6}
+    .logo{font-weight:700;color:var(--primary)}
+    .search{flex:1;margin:0 24px}
+    .hero{padding:48px 40px;text-align:center}
+    .hero h1{margin:0;font-size:36px}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;padding:20px 40px}
+    .card{background:#fbfdff;border-radius:8px;padding:14px;border:1px solid #eef2f6}
+    .card img{width:100%;height:120px;object-fit:cover;border-radius:6px}
+    .cta{display:inline-block;margin-top:8px;padding:8px 12px;background:var(--primary);color:#fff;border-radius:6px;text-decoration:none}
+    .meta{color:var(--muted);font-size:13px}
+    footer{padding:20px 40px;color:#889}
+    a.back{color:var(--primary);text-decoration:none}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">侠聚 hlx</div>
+    <div class="search"><input style="width:100%;padding:12px;border-radius:8px;border:1px solid #e6eef7" placeholder="搜索游戏/工具/帖子"></div>
+    <nav><a class="back" href="/hlx/">← 返回总览</a></nav>
+  </header>
+  <section class="hero">
+    <h1>更简单的手游资源</h1>
+    <p style="color:#556;margin-top:8px">快捷搜索 · 精选资源 · 极速下载</p>
+  </section>
+  <section class="grid">
+    <div class="card"><img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='120'><rect width='400' height='120' fill='%23eef6ff'/><text x='20' y='70' font-size='20' fill='%230f6fc1'>Minecraft - 城市包 v1.2</text></svg>"><h4>城市建造包 v1.2</h4><div class="meta">作者 CraftStudio · 15MB</div><a class="cta" href="#">下载</a></div>
+    <div class="card"><img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='120'><rect width='400' height='120' fill='%23eef6ff'/><text x='20' y='70' font-size='20' fill='%230f6fc1'>工具 - 游戏加速器</text></svg>"><h4>轻量加速器</h4><div class="meta">兼容 Android 8+ · 无广告</div><a class="cta" href="#">查看</a></div>
+    <div class="card"><img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='120'><rect width='400' height='120' fill='%23eef6ff'/><text x='20' y='70' font-size='20' fill='%230f6fc1'>攻略 - 新手指南</text></svg>"><h4>新手安装指南</h4><div class="meta">2026-03-20 · 12 条评论</div><a class="cta" href="#">阅读</a></div>
+  </section>
+  <footer>示例页面 — Modern Minimal · <a href="/hlx/">返回总览</a></footer>
+</body>
+</html>
